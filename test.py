@@ -1,7 +1,7 @@
 import serial
 import time
 
-SERIAL_PORT = "/dev/ttyUSB0"
+SERIAL_PORT = "/dev/ttyACM0"
 BAUD_RATE = 1000000
 
 def send_servo_command(id, addr, value):
